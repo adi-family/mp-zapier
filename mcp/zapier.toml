@@ -1,0 +1,6 @@
+name = "Zapier"
+description = "Zapier's official remote MCP server — run authorized actions across 8,000+ SaaS apps connected to your Zapier account."
+
+[transport]
+kind = "http"
+url = "https://mcp.zapier.com/api/v1/connect"
