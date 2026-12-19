@@ -1,0 +1,12 @@
+kind = "webhook"
+runtime = "ts"
+description = "Receives Webhooks by Zapier POST deliveries, verifies a shared secret header in constant time, emits zapier.<event> ADI events, and optionally launches an agent."
+enabled = false
+code_file = "zapier-webhook.ts"
+
+[extra]
+webhook_secret_env = "ZAPIER_WEBHOOK_SECRET"
+secret_header = "x-zapier-secret"
+agent = ""
+events = "*"
+emit_events = "true"
